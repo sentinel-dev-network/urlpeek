@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urlpeek"
+version = "0.1.0"
+description = "Dissect a URL: components, decoded query params, IDN/punycode reveal, red flags"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Sentinel Dev Network" }]
+requires-python = ">=3.9"
+keywords = ["url", "parse", "idn", "punycode", "phishing", "cli"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Topic :: Utilities",
+]
+
+[project.scripts]
+urlpeek = "urlpeek.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/sentinel-dev-network/urlpeek"
+
+[tool.setuptools]
+packages = ["urlpeek"]
